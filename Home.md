@@ -17,3 +17,5 @@
 ## Contents
 
 - [Project work plan](https://github.com/erenburuk/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Work-Plan)
+
+- [Literature Review.docx](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/files/13320647/Literature.Review.docx)
