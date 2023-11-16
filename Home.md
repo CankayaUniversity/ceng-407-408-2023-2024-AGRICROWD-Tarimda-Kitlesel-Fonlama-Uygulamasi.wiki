@@ -1,6 +1,6 @@
-# AGRICROWD - Crowdfunding Application in Agriculture
+# AGRICROWD | Crowdfunding Application in Agriculture
 
-ADVISOR:
+Advisor:
 - Dr. Assoc. Prof. Gül TOKDEMİR
 
 Co-Advisors:
@@ -8,14 +8,10 @@ Co-Advisors:
 - Mustafa Bilal DEMİRKAN
 
 Team Members:
-- (201911063) [Adil TÜKENMEZ](https://github.com/adiltukenmez) 
-- (201911027) [Emirhan GÖKOĞLU](https://github.com/gklemr) 
-- (201911002) [Enes Ramazan AKDAMAR](https://github.com/remzn) 
-- (201911075) [Mustafa YILMAZ](https://github.com/mustyilmaz) 
-- (201911017) [Mustafa Eren BURUK](https://github.com/erenburuk) 
+- (201911063) Adil TÜKENMEZ ([@adiltukenmez](https://github.com/adiltukenmez))
+- (201911027) Emirhan GÖKOĞLU ([@gklemr](https://github.com/gklemr)) 
+- (201911002) Enes Ramazan AKDAMAR ([@remzn](https://github.com/remzn))
+- (201911075) Mustafa YILMAZ ([@mustyilmaz](https://github.com/mustyilmaz))
+- (201911017) Mustafa Eren BURUK ([@erenburuk](https://github.com/erenburuk))
 
-## Contents
-
-- [Project work plan](https://github.com/erenburuk/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Work-Plan)
-
-- [Literature Review.docx](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/files/13320647/Literature.Review.docx)
+See the sidebar for available documents.
