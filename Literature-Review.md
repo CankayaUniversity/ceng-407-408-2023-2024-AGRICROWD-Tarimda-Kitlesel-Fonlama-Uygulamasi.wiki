@@ -81,7 +81,11 @@ One of the major issues in traditional crowdfunding platforms has been fraud cas
 * Most of the time, no user verification is required to post a project, and once posted, there are few legal obligations to deliver on the project’s promises.[1]
 * The platform potentially shutting down without notice, money being held with the platform, rewards at mile- stones being delayed, campaign initiators ceasing communication, the promised product never being delivered, and backers not being fully refunded.[4]
 * The conventional method used by crowdfunding websites has a major drawback where contributors do not have any control over the money they have contributed, which often results in frauds and scams.[5]
-* Other issues include accountability of funds and copyright issues. Project data privacy is often compromised. Using web scrapers, project ideas from crowdfunding platforms which have not yet collected funds are stolen and implemented by wealthier individuals and institutions.[1]
+* Other issues include accountability of funds and copyright issues. Project data privacy is often compromised. Using web scrapers, project ideas from crowdfunding platforms which have not yet collected funds are stolen and implemented by wealthier individuals and institutions.[1]  
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/41166efb-925f-4cec-a03c-fa22db3f12c6" alt="Crowdfunding Table"/>
+</p>  
 
 # Blockchain
 The technology known as the blockchain was first revealed by Satoshi Nakamoto in his paper “Bitcoin: A Peer-to-Peer Electronic Cash System” (https:// bitcoin.org/bitcoin.pdf), which laid out the mathematical foundation for the bitcoin cryptocurrency. Although this was a groundbreaking paper, it was never actually submitted to a traditional peer-reviewed journal, and the author’s true identity is unknown. Blockchain technology is not only at the foundation of all cryptocurrencies, but it has found wide application in the more traditional financial industry. It also opened the door to new applications such as smart contracts.[6]  
@@ -131,9 +135,10 @@ There are various requirements that must be met in order to provide the desired 
 
 ## Various Technical Definitions of Blockchain
 Blockchain is a data structure; it is basically a linked list that uses hash pointers instead of normal pointers. Hash pointers are used to point to the previous block. The Structure of a generic blockchain can be visualized with the help of the following diagram: 
-<p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/9cefc3ef-3cf3-4aed-af9d-03ec6c2dfb22" alt="Sublime's custom image"/>
-</p>
+<p align="center">  
+
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/9cefc3ef-3cf3-4aed-af9d-03ec6c2dfb22" alt="Generic Blockchain Diagram"/>
+</p>  
 
 **Addresses:** Addresses are unique identifiers that are used in a transaction on the blockchain to denote senders and recipients. An address is usually a public key or derived from a public key. While addresses can be reused by the same user, addresses themselves are unique. In practice, however, a single user may not use the same address again and generate a new one for each transaction. This newly generated address will be unique. 
 
