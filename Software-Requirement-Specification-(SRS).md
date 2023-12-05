@@ -1,0 +1,1 @@
+[Document: Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/files/13572038/Software.Requirement.Specification.SRS.pdf)
