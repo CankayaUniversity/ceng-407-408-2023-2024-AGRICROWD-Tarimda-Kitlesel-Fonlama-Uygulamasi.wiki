@@ -1,4 +1,4 @@
-<div style="text-align: center;">
+<div align="center">
 
 # 🌾 AGRICROWD 🌾
 
@@ -9,7 +9,7 @@ Advisor: Dr. Assoc. Prof. Gül TOKDEMİR
 </div>
 <hr>
 
-## Co-Advisors:
+## Co-Advisors
 - Alper ATEŞ
 - Mustafa Bilal DEMİRKAN
 
