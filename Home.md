@@ -23,7 +23,7 @@ Advisor: Dr. Assoc. Prof. Gül TOKDEMİR
 
   - [CENG 407 Project Webpage](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Webpage)
 
-  - [CENG 407 Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki)
+  - [CENG 407 Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Software-Design-Description)
 
   - [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki)
 
