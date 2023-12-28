@@ -89,6 +89,7 @@ The integration of these technologies makes Agricrowd a reliable, accessible, an
 
 # 3. USER INTERFACE DESIGN  
 <p align="center">
+<br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/fa70e194-c856-473b-a869-0b07af57bbb7" alt="Home Page UI">
   <br>
   <em>Figure 5: Home Page</em>
@@ -97,12 +98,14 @@ The integration of these technologies makes Agricrowd a reliable, accessible, an
 In Figure 5, we can generally see the purpose of the project, and it is the first page we encounter when entering the site.  
 
 <p align="center">
+<br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/83f5fc88-b924-4b6c-81b8-f6adeb77e6ee" alt="Login Page UI">
   <br>
   <em>Figure 6: Login Page</em>
 </p>
 
 <p align="center">
+<br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/3380ada4-55f1-44f3-9402-5d02808ecb97" alt="Login Page UI">
   <br>
   <em>Figure 6: Login Page</em>
@@ -111,6 +114,7 @@ In Figure 5, we can generally see the purpose of the project, and it is the firs
 In Figure 6, there is a section where we can register to view projects in the system and make investments. This is also the area where we can log in to the system.  
 
 <p align="center">
+<br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/3380ada4-55f1-44f3-9402-5d02808ecb97" alt="Discover Page UI">
   <br>
   <em>Figure 7: Discover Projects on Map Page</em>
@@ -119,12 +123,14 @@ In Figure 6, there is a section where we can register to view projects in the sy
 In Figure 7, there is a mapping system where we can obtain information about the exact locations and progress of existing projects.  
 
 <p align="center">
+<br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/439136c4-689b-4738-8c76-76bbfafb959c" alt="Discover Projects Page UI">
   <br>
   <em>Figure 8: Discover Projects Page</em>
 </p>  
 
 <p align="center">
+<br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/4a4b238f-e727-48c4-84f8-711d86f1603e" alt="Project Details Page UI">
   <br>
   <em>Figure 9: Project Details Page</em>
@@ -133,6 +139,7 @@ In Figure 7, there is a mapping system where we can obtain information about the
 In Figure 9, there is a page where the user can see the details of the project they selected in the project selection screen. With the 'see option,' they can explore investment choices, and with the 'favorite' button, they can add the project to favorites for future reference.  
 
 <p align="center">
+<br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/17b3b6f6-19fa-43cb-8fbd-db586518659b" alt="Whitepaper Page UI">
   <br>
   <em>Figure 10: Whitepaper Page</em>
