@@ -83,7 +83,12 @@ The integration of these technologies makes Agricrowd a reliable, accessible, an
   <em>Figure 4: Activity Diagram</em>
 </p>
 
-### 2.1.5. Class Diagram
+### 2.1.5. Class Diagram  
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/ae96c3b2-9a92-4eab-9c9c-ef4dbdd4d87f" alt="Activity Diagram">
+  <br>
+  <em>Figure 4: Activity Diagram</em>
+</p>  
 
 ### 2.1.6. Sequence Diagram  
 
