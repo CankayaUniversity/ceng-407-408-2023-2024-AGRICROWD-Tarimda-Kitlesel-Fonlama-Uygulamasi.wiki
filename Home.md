@@ -12,10 +12,6 @@ Advisor: Dr. Assoc. Prof. Gül TOKDEMİR
 ## Project Description  
 The agricultural crowdfunding platform aims to revolutionize financial support for agricultural initiatives, acting as a catalyst for the advancement of farming practices and investment prospects. It is conceived to cater to a wide array of stakeholders, encompassing individual farmers, agricultural enterprises, and potential investors, establishing a synergistic ecosystem for sustainable agricultural progress.
 
-## Co-Advisors
-- Alper ATEŞ
-- Mustafa Bilal DEMİRKAN
-
 ## Project Contains  
 
   - [CENG 407 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Work-Plan)
@@ -31,6 +27,11 @@ The agricultural crowdfunding platform aims to revolutionize financial support f
   - [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki)
 
   - [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki)
+
+
+## Co-Advisors
+- Alper ATEŞ
+- Mustafa Bilal DEMİRKAN  
 
 ## Team Members
 
