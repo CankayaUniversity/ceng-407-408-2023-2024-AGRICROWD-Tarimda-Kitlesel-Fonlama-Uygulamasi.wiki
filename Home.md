@@ -21,7 +21,7 @@ Advisor: Dr. Assoc. Prof. Gül TOKDEMİR
 
   - [CENG 407 Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Software-Requirement-Specification)
 
-  - [CENG 407 Project Webpage](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Webpage)
+  - [CENG 407 Project Webpage](https://agricrowd.vercel.app/)
 
   - [CENG 407 Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Software-Design-Description)
 
