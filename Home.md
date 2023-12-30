@@ -9,6 +9,9 @@ Advisor: Dr. Assoc. Prof. Gül TOKDEMİR
 </div>
 <hr>
 
+## Project Description  
+The agricultural crowdfunding platform aims to revolutionize financial support for agricultural initiatives, acting as a catalyst for the advancement of farming practices and investment prospects. It is conceived to cater to a wide array of stakeholders, encompassing individual farmers, agricultural enterprises, and potential investors, establishing a synergistic ecosystem for sustainable agricultural progress.
+
 ## Co-Advisors
 - Alper ATEŞ
 - Mustafa Bilal DEMİRKAN
