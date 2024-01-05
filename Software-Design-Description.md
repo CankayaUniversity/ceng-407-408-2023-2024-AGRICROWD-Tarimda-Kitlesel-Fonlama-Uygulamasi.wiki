@@ -91,56 +91,109 @@ The integration of these technologies makes Agricrowd a reliable, accessible, an
 </p>  
 
 ### 2.1.6. Sequence Diagram  
+#### 2.1.6.1. Register Sequence Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/8e6ad96a-6897-4048-a4fd-386637d147e8" alt="Sequence Diagram">
+  <br>
+  <em>Figure 6: Register Sequence Diagram</em>
+</p>  
+
+#### 2.1.6.2. Login Sequence Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/a206f815-aaf9-47e7-9dac-7640ffe3182a" alt="Sequence Diagram">
+  <br>
+  <em>Figure 7: Login Sequence Diagram</em>
+</p>  
+
+#### 2.1.6.3. Add Project Sequence Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/9b50f464-2b6e-41bd-a547-589f98d911a2" alt="Sequence Diagram">
+  <br>
+  <em>Figure 8: Add Project Sequence Diagram</em>
+</p>  
+
+#### 2.1.6.4. Investment Sequence Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/39cf1132-6c44-42a0-96d4-d68682f96b45" alt="Sequence Diagram">
+  <br>
+  <em>Figure 9: Investment Sequence Diagram</em>
+</p>  
+
+#### 2.1.6.5. Giving Receiving Reward Sequence Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/a5c7fce2-5576-4972-a43c-eb14e8921e88" alt="Sequence Diagram">
+  <br>
+  <em>Figure 10: Giving Receiving Reward Sequence Diagram</em>
+</p>  
+
+#### 2.1.6.6. Maintenance Sequence Diagram 
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/58966b35-fc18-49a1-9ee3-558cf89ab7f1" alt="Sequence Diagram">
+  <br>
+  <em>Figure 11: Maintenance Sequence Diagram</em>
+</p>  
 
 # 3. USER INTERFACE DESIGN  
 <p align="center">
 <br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/fa70e194-c856-473b-a869-0b07af57bbb7" alt="Home Page UI">
   <br>
-  <em>Figure 6: Home Page</em>
+  <em>Figure 12: Home Page</em>
 </p>  
 
-In Figure 6, we can generally see the purpose of the project, and it is the first page we encounter when entering the site.  
+In Figure 12, we can generally see the purpose of the project, and it is the first page we encounter when entering the site.  
 
 <p align="center">
 <br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/83f5fc88-b924-4b6c-81b8-f6adeb77e6ee" alt="Login Page UI">
   <br>
-  <em>Figure 7: Login Page</em>
+  <em>Figure 13: Login Page</em>
 </p>
 
-In Figure 7, there is a section where we can register to view projects in the system and make investments. This is also the area where we can log in to the system.  
+In Figure 13, there is a section where we can register to view projects in the system and make investments. This is also the area where we can log in to the system.  
 
 <p align="center">
 <br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/3380ada4-55f1-44f3-9402-5d02808ecb97" alt="Discover Page UI">
   <br>
-  <em>Figure 8: Discover Projects on Map Page</em>
+  <em>Figure 14: Discover Projects on Map Page</em>
 </p>  
 
-In Figure 8, there is a mapping system where we can obtain information about the exact locations and progress of existing projects.  
+In Figure 14, there is a mapping system where we can obtain information about the exact locations and progress of existing projects.  
 
 <p align="center">
 <br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/439136c4-689b-4738-8c76-76bbfafb959c" alt="Discover Projects Page UI">
   <br>
-  <em>Figure 9: Discover Projects Page</em>
+  <em>Figure 15: Discover Projects Page</em>
 </p>  
 
 <p align="center">
 <br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/4a4b238f-e727-48c4-84f8-711d86f1603e" alt="Project Details Page UI">
   <br>
-  <em>Figure 10: Project Details Page</em>
+  <em>Figure 16: Project Details Page</em>
 </p>  
 
-In Figure 10, there is a page where the user can see the details of the project they selected in the project selection screen. With the 'see option,' they can explore investment choices, and with the 'favorite' button, they can add the project to favorites for future reference.  
+In Figure 16, there is a page where the user can see the details of the project they selected in the project selection screen. With the 'see option,' they can explore investment choices, and with the 'favorite' button, they can add the project to favorites for future reference.  
 
 <p align="center">
 <br>
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/17b3b6f6-19fa-43cb-8fbd-db586518659b" alt="Whitepaper Page UI">
   <br>
-  <em>Figure 11: Whitepaper Page</em>
+  <em>Figure 17: Whitepaper Page</em>
 </p>  
 
 # 4. REFERENCES
