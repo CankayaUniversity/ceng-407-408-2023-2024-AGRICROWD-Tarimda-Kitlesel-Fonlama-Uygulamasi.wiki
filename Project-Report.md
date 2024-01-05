@@ -743,4 +743,256 @@ The platform will adhere to stringent security measures, employing encryption st
 
 # Software Design Document (SDD)
 
+# 10. INTRODUCTION  
 
+## 10.1. Purpose  
+
+This Software Design Document (SDD) defines the detailed software design and architecture of the "Agricrowd" platform. Agricrowd is designed to facilitate the more efficient distribution of financial support and resources in the agricultural sector, providing farmers and agricultural entrepreneurs with the necessary tools and resources to realize innovative projects. This document provides in-depth information required to understand the functional and technological aspects of the platform, guiding developers, designers, and project managers. By comprehensively addressing the system's components, interfaces, data structures, security policies, and user interactions, it offers a clear understanding and consistent vision across all aspects of the project. The goal is to position the Agricrowd platform as a sustainable and effective solution, overcoming current challenges in the agricultural sector. This will enable agricultural projects to reach a broader investor base, fostering innovation and development in the agricultural sector and ultimately contributing to global food security.  
+
+## 10.2. Scope
+This SDD comprehensively addresses the software components, technological framework, functionality, and user interactions of the "Agricrowd" platform. The scope includes the system's architecture, data models, user interface design, security measures, performance requirements, scalability strategies, and future development pathways. It is designed to provide a clear explanation of how the platform offers a solution for various types of users, the technological infrastructure of this solution, and how users will interact with the platform.  
+
+## 10.3. Glossary  
+
+| Term                  | Definition                                                             |
+|-----------------------|------------------------------------------------------------------------|
+| Agricrowd             | Agricultural crowdfunding platform.                                   |
+| Software Design Document (SDD) | A document outlining software design.                           |
+| Blockchain            | Distributed ledger technology for secure and immutable data recording.|
+| Investee              | Typically the project or entrepreneur seeking funds.                 |
+| Investor              | An individual or organization providing capital to projects or ventures.|
+| Smart Contract        | Self-executing contracts running on a blockchain, triggered by specific conditions.|
+| Cryptocurrency        | Digital or virtual currency secured using encryption techniques.      |
+| Wallet                | Secure digital asset storage for blockchain transactions.             |
+| React                 | React is an open-source JavaScript library for building user interfaces on web applications, known for its efficiency in rendering and managing dynamic, interactive components.|  
+
+# 10.4. Overview of Document
+
+This section provides a concise summary of the document's structure and content, offering readers a clear guide to the information and details they will encounter in the following sections. It also outlines the purpose of each section and its role in the overall development process of the "Agricrowd" project. By doing so, this section provides readers with a comprehensive understanding of what to expect as they navigate through the document and presents a general framework for the design and development process of "Agricrowd."
+
+# 10.5. Motivation
+
+"Agricrowd" has been designed in response to the current challenges and opportunities in the agricultural sector. This section elaborates on the sources of inspiration behind the project, its objectives, and its long-term vision. It provides an in-depth perspective on how "Agricrowd" aims to transform the agricultural sector, offer new opportunities to farmers and entrepreneurs, and create value for investors. Additionally, it emphasizes the project's social impact, its potential to promote sustainable agricultural practices, and how it intends to bring together the global agricultural community. The Motivation section highlights that "Agricrowd" is not just a technological initiative but also possesses a comprehensive social mission.
+
+# 11. SYSTEM DESIGN
+
+The system design of Agricrowd has been thoughtfully and thoroughly planned to meet the functional and technological requirements of the platform. This section details the fundamental architectural building blocks, components, and their interrelationships within Agricrowd. The system design is meticulously prepared to ensure that users can use the platform efficiently, securely, and effectively.
+
+## 11.1. Architectural Design
+
+The architectural design of Agricrowd lays the foundation for the agricultural crowdfunding platform and effectively brings together farmers and investors. Utilizing modern and scalable technologies (Node.js, React, MongoDB, and Ethereum), the platform enables users to easily create, showcase, and fundraise for projects. With a focus on security and efficiency, Agricrowd provides a transparent and reliable environment to meet the financing needs of the agricultural sector.
+
+### 11.1.1. Problem Description
+
+Agricrowd is a crowdfunding platform aimed at addressing a fundamental issue in the agricultural sector — the limited access to financing for farmers and agricultural entrepreneurs. The constraints of traditional financing methods pose significant barriers, particularly for small-scale farmers and new ventures. The platform seeks to tackle this problem by presenting these users' projects to a broad investor base and facilitating the fundraising process. The primary challenge is creating a reliable, accessible, and transparent environment that meets the varying needs of different user groups such as farmers, entrepreneurs, and investors. Agricrowd aims to fulfill these needs, thereby fostering sustainable growth and supporting innovative projects in the agricultural sector.
+
+### 11.1.2. Technologies Used
+
+Agricrowd utilizes modern and powerful technologies to create an effective crowdfunding platform in the agricultural sector. The technologies selected to meet the needs for performance, scalability, and security include:
+
+- **Frontend:** React - Offers dynamic and responsive user experiences. Its component-based architecture allows for the rapid and efficient development of user interfaces. [17]
+- **Backend:** Node.js - Provides robust data processing and API services, ensuring the platform operates quickly and reliably. Node.js is particularly adept at managing high concurrent transactions. [18]
+- **Database:** MongoDB - An ideal choice for flexible data structures and fast query responses. It effectively manages large data sets and offers high performance. [19]
+- **Blockchain:** Ethereum - Used for smart contracts and secure transactions. Ethereum's widely-adopted platform ensures transparent and reliable fund management. [20]
+- **MetaMask Wallet:** Enables users to easily interact with the Ethereum network. It's a fundamental tool for managing crypto assets and interacting with smart contracts. [21]
+- **Solidity and Remix:** Solidity is the preferred language for developing Ethereum smart contracts. Remix is a web-based IDE used for the development, testing, and deployment of these contracts. [22]
+- **IPFS and Pinata:** Distributed file storage solutions. IPFS offers efficient data storage, while Pinata provides easy access and management. Together, they optimize the platform's data storage and access processes. [23]
+- **Blockchain Test Networks (Sepolia, etc.):** Ethereum's test networks are used to test smart contracts and transactions before they are deployed on the main network. These networks help identify errors and security vulnerabilities early in the development process, ensuring the platform is safer and more effectively presented to users. [24]
+
+The integration of these technologies makes Agricrowd a reliable, accessible, and transparent crowdfunding platform for farmers, entrepreneurs, and investors in the agricultural sector. Each technology has been carefully selected and implemented to enhance the overall performance and user experience of the platform.  
+
+### 11.1.3. Data Flow Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/cfddbf29-3f7b-4db2-a56f-c12c27839b79" alt="Context Diagram">
+  <br>
+  <em>Figure 7 Context Diagram - DFD Level-0</em>
+</p>  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/610b8056-d6c3-4004-b42e-b70ffe96756d" alt="DFD">
+  <br>
+  <em>Figure 8 DFD Level-1</em>
+</p> 
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/fab09b99-c48f-40cc-bfc0-32a97bed8779" alt="DFD">
+  <br>
+  <em>Figure 9 DFD Level-2</em>
+</p> 
+
+### 11.1.4. Activity Diagram
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/da6b1696-dc32-4b1f-8d21-002560506e92" alt="Activity Diagram">
+  <br>
+  <em>Figure 10 Activity Diagram</em>
+</p>  
+
+### 11.1.5. Class Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/79dd49c3-b7f8-496b-b1af-5459e674259b" alt="Class Diagram">
+  <br>
+  <em>Figure 11 Class Diagram</em>
+</p>  
+
+### 11.1.6. Sequence Diagram  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/931318d5-01a8-4519-82e0-87aad77fc860" alt="Sequence Diagram">
+  <br>
+  <em>Figure 12 Register Sequence Diagram</em>
+</p>  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/5f79a4d8-af96-4401-a476-ab56e938d6c0" alt="Sequence Diagram">
+  <br>
+  <em>Figure 13 Login Sequence Diagram</em>
+</p>  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/9a6cf7a4-8fff-4cd5-b5b8-523e17d79c96" alt="Sequence Diagram">
+  <br>
+  <em>Figure 14 Add Project Sequence Diagram</em>
+</p>  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/33ba22f2-9b62-42dd-8522-4f769c6e5e91" alt="Sequence Diagram">
+  <br>
+  <em>Figure 15 Investment Sequence Diagram</em>
+</p>         
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/55f47d5b-99a5-48d1-afd9-a2b855415747" alt="Sequence Diagram">
+  <br>
+  <em>Figure 16 Giving/Receiving Sequence Diagram</em>
+</p>  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/5b559e9b-b1e7-4b79-8625-dd71dd12fc03" alt="Sequence Diagram">
+  <br>
+  <em>Figure 17 Maintenance Sequence Diagram</em>
+</p>  
+
+
+# USER INTERFACE DESIGN  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/a74d2604-f130-4a76-bc65-cebd94639f2c" alt="Main Page">
+  <br>
+  <em>Figure 18 Main Page</em>
+</p>  
+In Figure 18, we can generally see the purpose of the project, and it is the first page we encounter when entering the site.  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/dcb3d70c-5218-400b-a759-8dc77c6acc93" alt="Login Page">
+  <br>
+  <em>Figure 19 Login Page</em>
+</p>  
+  
+In Figure 19, there is a section where we can register to view projects in the system and make investments. This is also the area where we can log in to the system.  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/a0fd0507-bdeb-4a46-a3db-2cbd26200664" alt="Projects on Map Page">
+  <br>
+  <em>Figure 20 Projects on Map Page</em>
+</p>  
+In Figure 20, there is a mapping system where we can obtain information about the exact locations and progress of existing projects.  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/ca925138-ae82-4f56-a00f-63e6498e49a4" alt="Discover Projects Page">
+  <br>
+  <em>Figure 21 Discover Projects Page</em>
+</p>  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/59cd6424-6ae3-4698-9e4d-48d879093fd3" alt="Project Description Page">
+  <br>
+  <em>Figure 22 Project Description Page</em>
+</p>  
+In Figure 22, there is a page where the user can see the details of the project they selected in the project selection screen. With the 'see option,' they can explore investment choices, and with the 'favorite' button, they can add the project to favorites for future reference.  
+
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/b842ef10-7781-498e-802a-01d3db21d572" alt="Whitepaper Page">
+  <br>
+  <em>Figure 23 Whitepaper Page</em>
+</p>   
+In Figure 23, we have our whitepaper document that outlines the working principle, application areas, and advantages of our product.  
+
+# 13. Work Plan  
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/d407017b-8ee7-4e60-a79b-6897aaa738e7" alt="Work Plan">
+  <br>
+  <em>Figure 24 Work Plan</em>
+</p> 
+
+# REFERENCES
+
+[1]. H. S. Rao, P. Sinha, S. S. B. C, V. K. P. Aniketh and N. M., "Blockchain Based Crowdfunding Platforms - Exploratory Literature Survey," 2023 5th Biennial International Conference on Nascent Technologies in Engineering (ICNTE), Navi Mumbai, India, 2023, pp. 1-4, doi: 10.1109/ICNTE56631.2023.10146727.
+
+[2]. P. Shelke, S. Zanjal, R. Patil, D. Desai, H. Chavan and V. Kulkarni, "Blockchain Technology Based Crowdfunding Using Smart Contracts," 2022 International Conference on Augmented Intelligence and Sustainable Systems (ICAISS), Trichy, India, 2022, pp. 939-943, doi: 10.1109/ICAISS55157.2022.10010749.
+
+[3]. https://stripe.com/resources/more/four-types-of-crowdfunding-for-startups-and-how-to-choose-one#donation-based-crowdfunding
+
+[4]. Saadat, Md. Nazmus, Syed Abdul Halim, Husna Osman, Rasheed Mo- hammad Nassr and Megat F. Zuhairi. “Blockchain based crowdfunding systems.” Indonesian Journal of Electrical Engineering and Computer Science (2019): n. Pag.
+
+[5]. Jadye, Siddhesh, Swarup Chattopadhyay, Yash Khodankar, and Nita Patil. ”Decentralized Crowdfunding Platform Using Ethereum Blockchain Technology.” (2021).
+
+[6]. M. Di Pierro, "What Is the Blockchain?," in Computing in Science & Engineering, vol. 19, no. 5, pp. 92-95, 2017, doi: 10.1109/MCSE.2017.3421554.
+
+[7]. Bashir Imran. 2017. Mastering Blockchain: Distributed Ledgers Decentralization and Smart Contracts Explained. Birmingham UK: Packt Publishing.
+
+[8]. Rodeck David, Curry Benjamin(Apr 28, 2022) “What Is Blockchain?” https://communications.pasenategop.com/wp-content/uploads/sites/15/2022/06/What-Is-Blockchain.pdf
+
+[9]. Nofer, M., Gomber, P., Hinz, O. et al. Blockchain. Bus Inf Syst Eng 59, 183–187 (2017). https://doi.org/10.1007/s12599-017-0467-3
+
+[10]. Blockchain Council. "Types of Blockchains Explained - Public Vs. Private Vs. Consortium, https://www.blockchain-council.org/blockchain/types-of-blockchains-explained-public-vs-private-vs-consortium/.
+
+[11]. Atzori M (2015) Blockchain technology and decentralized governance: Is the state still necessary? Work Pap
+
+[12]. Zhao, Hongjiang and Coffie, Cephas P.K, The Applications of Blockchain Technology in Crowdfunding Contract (January 11, 2018).
+
+[13]. L. Dong and J. Shangjie, "Website Construction Based on Web2.0 Technology," 2011 International Symposium on Computer Science and Society, Kota Kinabalu, Malaysia, 2011, pp. 3-6, doi: 10.1109/ISCCS.2011.8.
+
+[14]. Modan Shahil, October 25, 2023, “The benefits of ReactJS and reasons to choose it for your Project”.
+
+[15]. S. Pandey, S. Goel, S. Bansla and D. Pandey, "Crowdfunding Fraud Prevention using Blockchain," 2019 6th International Conference on Computing for Sustainable Global Development (INDIACom), New Delhi, India, 2019, pp. 1028-1034.
+
+[16]. Jeannie Evers, Emdash Editing, Emdash Editing, “Geography, Geographic Information Systems (GIS), Physical Geography”, National Geographic Society, November 3, 2023
+
+[17]. Facebook. "React - A JavaScript library for building user interfaces." https://reactjs.org/docs/getting-started.html
+
+[18]. Node.js Foundation. "Node.js Documentation." https://nodejs.org/en/docs/
+
+[19]. Reference: MongoDB, Inc. "MongoDB Documentation." https://docs.mongodb.com/
+
+[20]. Buterin, Vitalik. "Ethereum Whitepaper." https://ethereum.org/en/whitepaper/
+
+[21]. MetaMask. "MetaMask Documentation." https://docs.metamask.io/
+
+[22]. Ethereum. "Solidity Documentation." https://docs.soliditylang.org/
+
+[23]. Protocol Labs. "IPFS Documentation." https://docs.ipfs.io/
+
+[24]. Ethereum.org. "Ethereum Test Networks." https://ethereum.org/en/developers/docs/networks/
+
+
+                                                                                                                                      
