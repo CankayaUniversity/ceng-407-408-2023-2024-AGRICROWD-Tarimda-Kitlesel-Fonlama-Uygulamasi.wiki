@@ -382,4 +382,365 @@ With GIS technology, people can compare the locations of different things in ord
   <em>Figure 3 GIS Structure</em>
 </p>  
 
-# Software Requirements Specification (SRS)
+# Software Requirements Specification (SRS)  
+
+# 7. Introduction
+
+## 7.1. Purpose
+
+This Software Requirements Specification (SRS) document outlines the requirements and specifications for an innovative agricultural crowdfunding platform. The platform aims to revolutionize traditional funding models for agricultural projects by leveraging cutting-edge technologies such as blockchain, smart contracts, and modern web frameworks. This document serves as a blueprint to define the functionalities, constraints, and technical specifications of the proposed platform.
+
+## 7.2. Scope of Project
+
+The agricultural crowdfunding platform aims to revolutionize financial support for agricultural initiatives, acting as a catalyst for the advancement of farming practices and investment prospects. It is conceived to cater to a wide array of stakeholders, encompassing individual farmers, agricultural enterprises, and potential investors, establishing a synergistic ecosystem for sustainable agricultural progress.
+
+The core objectives of the platform encompass:
+- Empowerment of agricultural initiatives
+- Facilitation of investment opportunities
+- Assurance of transparency among all participants
+
+By providing a dynamic online hub, the platform enables farmers and agricultural project initiators to showcase their ventures, solicit financial backing, and establish collaborations within a global network of potential investors.
+
+Key functionalities include:
+- Creation of comprehensive user profiles
+- Detailed project listings
+- Secure and transparent payment processing
+- Implementation of smart contracts
+- Blockchain-based transaction records
+- Audit trails ensuring transparency and traceability
+
+The platform targets a diverse audience, including farmers, agricultural entrepreneurs, investors, and donors keen on supporting innovative agricultural endeavors. On the technical side, the development involves utilizing React.js, Node.js, and Express.js for frontend and backend functionalities, employing MongoDB for robust database management, and enforcing stringent security measures to safeguard user data and uphold platform integrity.  
+
+## 7.3.	Glossary  
+
+| **Term**            | **Definition**                                                                                                                                                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Blockchain**      | "Blockchain” is a distributed database or ledger used in many industries. This technology can be used for a variety of purposes, including cryptocurrencies, decentralized finance (DeFi) applications, non-unique tokens (NFTs), and smart contracts.[1] |
+| **Smart Contracts** | A “Smart Contract” is a self-executing program that automates the necessary processes in an agreement or contract.[2]                                                                                                             |
+| **Cryptocurrency**  | A digital or virtual currency secured by cryptography, allowing secure and anonymous transactions, commonly built on blockchain technology.                                                                                       |
+| **Decentralization**| The distribution of control and authority across multiple nodes or individuals rather than being concentrated in a single central entity.                                                                                          |
+| **Transparency**    | Refers to the openness and accessibility of information within a system, ensuring that data and processes are visible, accountable, and easily understood by stakeholders.                                                        |
+| **Crowdfunding**    | Crowdfunding is the process of raising funds for a project or venture by obtaining small amounts of money from a large number of people, often facilitated through online platforms.                                                 |
+| **Transaction**     | A "transaction" in blockchain refers to the transfer or exchange of digital assets, utilizing a transparent, secure, and decentralized record-keeping system.                                                                        |
+| **Entrepreneur**    | An Entrepreneur is an individual with the ability to establish, manage their own business, and often implement innovative projects with new ideas or ventures.    
+
+## 7.4. References
+[1]. https://decrypt.co/resources/blockchain-basics-what-is-blockchain  
+[2]. https://www.investopedia.com/terms/s/smart-contracts.asp  
+
+## 7.5.	Overview of the Document  
+The SRS document encompasses various sections, outlining both functional and non-functional requirements, system features, technical architecture, and constraints. It provides a comprehensive understanding of the agricultural crowdfunding platform's specifications, guiding the development process and ensuring alignment with project goals.  
+
+# 8. Overall Description
+
+## 8.1. Product Perspective
+
+The agricultural crowdfunding platform embodies an innovative digital environment specifically designed to revolutionize the financial landscape within the agricultural sector. Functioning as an independent and comprehensive online solution, it serves as a pivotal point of connection between agricultural project initiators, encompassing individual farmers, cooperatives, and larger-scale agricultural enterprises, and potential investors, including individuals, organizations, or institutions interested in supporting these initiatives.
+
+### 8.1.1. Development Methodology
+
+The platform's development methodology is anchored in the agile framework, an iterative and flexible approach that accommodates evolving project requirements and ensures a responsive development lifecycle. Agile methodology, with its emphasis on adaptability and collaboration, allows for incremental development, continuous feedback, and adjustments throughout the project lifecycle.
+
+The development process initiates with a comprehensive analysis of stakeholder requirements, establishing a foundational understanding of the platform's core functionalities and features. Following this, the development team engages in a series of iterative sprints, each focused on specific aspects of the platform's architecture, design, and functionality.
+
+The agile methodology's hallmark of iterative cycles fosters constant communication and collaboration between development teams, stakeholders, and end-users. Regular sprint reviews and retrospectives enable the team to evaluate progress, identify potential bottlenecks, and adapt swiftly to changing requirements.
+
+Furthermore, embracing an agile mindset encourages the integration of best practices and innovative technologies into the development process. This facilitates the seamless incorporation of emerging trends and technologies, ensuring the platform remains adaptable, scalable, and aligned with industry standards.
+
+Throughout the development lifecycle, agile principles, such as flexibility, adaptability, and customer-centricity, guide the development team in delivering a robust, user-friendly, and feature-rich agricultural crowdfunding platform.
+
+## 8.2. User Characteristics
+
+### 8.2.1. Investee
+
+- Investee must upload details of the own project.
+- Investee must enter the progress of the project into the system in detail.
+- The investee should distribute the profits generated from product sales back through the system, particularly in a reward-based system.
+
+### 8.2.2. Investor
+
+- Investors should be able to thoroughly examine the details of projects.
+- Investors should have the option to either contribute donations or engage in reward-based funding for projects.
+- Investors should have the option to either contribute donations or engage in reward-based funding for projects.
+
+### 8.2.3. Admin
+
+- The Admin must have the capability to schedule maintenance operations within the system to ensure its smooth functioning.
+- The Admin should regularly review system performance and apply necessary updates or fixes to enhance functionality and security.
+- The Admin may need to oversee the system's infrastructure to optimize for performance and cost-efficiency.
+- Additionally, the Admin should monitor user activities for compliance with platform policies and take appropriate action when necessary.
+
+# 9. Requirements Specification
+
+## 9.1. External Interface Requirements
+
+### 9.1.1. User Interfaces
+
+The platform will feature an intuitive and user-centric web interface developed using React.js. It will offer a user-friendly dashboard enabling farmers and project initiators to showcase their ventures and allowing investors to explore projects and participate in crowdfunding activities seamlessly. The interface will prioritize accessibility, ensuring ease of navigation and interaction across various devices and screen sizes.
+
+### 9.1.2. Hardware Interfaces
+
+The platform's hardware requirements are minimal and will support standard web browser functionalities, allowing users to access the platform across a broad spectrum of devices including desktops, laptops, tablets, and smartphones.
+
+### 9.1.3. Software Interfaces
+
+To ensure seamless interaction between various components, the platform integrates Node.js and Express.js for the backend, MongoDB for data storage, and blockchain technologies for secure and transparent transactions. Additionally, the platform communicates with third-party digital wallets such as MetaMask. This integration is essential in providing users with a secure and efficient mechanism for managing digital assets, enabling the smooth processing of transactions and the execution of smart contracts, which are pivotal to the platform's digital transaction capabilities.
+
+### 9.1.4. Communications Interfaces
+
+The platform will utilize HTTPS (Hypertext Transfer Protocol Secure) for secure communication between users' browsers and the platform's servers, ensuring data confidentiality and integrity.
+
+## 9.2. Functional Requirements
+
+### 9.2.1. Profile Management Use Case
+
+**Use Case:**
+- Register
+- Login
+- Modify User Information 
+- Logout
+
+**Diagram:**  
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/b447a117-5c0e-4fa5-9c5c-502a9cb5f66e" alt="Use Case">
+  <br>
+  <em>Figure 4 Profile Management Use Case</em>
+</p>  
+
+# Initial Step by Step Description
+
+## New User Registration:
+
+**Pre-Conditions:**
+- The user must intend to register in the system.
+- The user should provide necessary information (name, email, password, etc.) during registration.
+
+**Scenario:**
+New users provide the necessary information to register in the system and choose their preferences among role options. These preferences determine whether they will register as an investor or a user seeking investment (Investee). After entering their personal information, users can register in the system.
+
+**Post-Conditions:**
+- The user must register by selecting one of the role options (Investor or Investee).
+- The system successfully completes the registration process, allowing the user to log in to the system.
+
+## Login Process:
+
+**Pre-Conditions:**
+- The user must have previously registered.
+- The user must enter the correct username and password.
+
+**Scenario:**
+Registered users can log into the system with the accounts they created earlier. They log in by authenticating their identity with a username and password. This enables them to access their accounts and be authorized by the system.
+
+**Post-Conditions:**
+- The user safely logs out of the system.
+- The system terminates the user's session and restricts the user's access.
+
+## Modify User Information:
+
+**Pre-Conditions:**
+- The user must have logged into the system.
+- The user must have permission to edit their profile information.
+
+**Scenario:**
+After logging in, users have the authority to edit their profile information. They can use the "Modify User Information" option to update their user details, correct any incomplete or inaccurate information. This step allows users to keep their personal information up to date.
+
+**Post-Conditions:**
+- The user can successfully update their profile information.
+- The system records the user's changes and identifies the user with updated information.
+
+## Logout Process:
+
+**Pre-Conditions:**
+- The user must want to log out while being logged into the system.
+
+**Scenario:**
+The logout process allows users to sign out of the system. Users securely log out, terminating their session and exiting the services provided by the system.
+
+**Post-Conditions:**
+- The user safely logs out of the system.
+- The system terminates the user's session and restricts the user's access.
+
+## Investment Use Case Diagram
+
+**Use Case:**
+- Add a project
+- Invest in a project
+- Receive Investment
+- Give Reward
+- Receive Reward
+
+**Diagram:**  
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/9f2575ec-a364-4984-81b3-64f2273860b8" alt="Use Case">
+  <br>
+  <em>Figure 5 Investment Use Case Diagram</em>
+</p>  
+
+# Brief Description:
+
+This use case involves transactions between Investee and Investor users. The first scenario covers listing projects and making investments. The second scenario includes the Investee seeking investment and the Investor making the investment by either purchasing company shares or donating to the project. The final scenario encompasses transactions such as acquiring products or company shares in return for the investments made.
+
+## Initial Step by Step Descriptions of Scenarios:
+
+### Scenario 1: Add Project List, View Project List, Invest a Project
+- **Add Project List**
+  - **Pre-Condition:**
+    - Investee must have logged into the system.
+  - **Scenario:**
+    - Investee adds new projects to the system.
+  - **Post-Condition:**
+    - A new project is successfully added to the system and listed.
+
+- **View Project List**
+  - **Pre-Condition:**
+    - Investor or Investee must have logged into the system.
+  - **Scenario:**
+    - Investor views the list of existing projects.
+  - **Post-Condition:**
+    - The list of existing projects is displayed to the user.
+
+- **Invest a Project**
+  - **Pre-Condition:**
+    - Investor must have viewed the projects and made a selection.
+  - **Scenario:**
+    - Investor chooses to invest in a specific project.
+  - **Post-Condition:**
+    - Investment is made into a specific project.
+
+### Scenario 2: Receive Investment, Buy Company Project Shares, Donation, Invest a Project
+- **Receive Investment**
+  - **Pre-Condition:**
+    - Investee must have added the projects to the system and they should have been selected by investors.
+  - **Scenario:**
+    - Investee receives investment for their projects.
+  - **Post-Condition:**
+    - Investment is made into the project.
+
+- **Buy Company Project Shares**
+  - **Pre-Condition:**
+    - Investor must have identified suitable projects to purchase shares of the company, enabling them to receive a proportional share of profits corresponding to the invested amount.
+  - **Scenario:**
+    - This scenario emphasizes that the "Buy Company Project Shares" step requires the investor to select appropriate projects for purchasing shares, allowing them to gain a proportionate share of profits based on their investment amount.
+  - **Post-Condition:**
+    - Shares of the company's projects are successfully acquired, entitling the investor to a proportional share of profits based on the invested amount.
+
+- **Invest a Project**
+  - **Pre-Condition:**
+    - Investor must have decided to invest in a new project.
+  - **Scenario:**
+    - Investor invests in a new project.
+    - Donation: Investor makes the investment through a donation.
+    - Invest a Project: Investor makes the investment by purchasing company shares.
+  - **Post-Condition:**
+    - Investment is made into the new project.
+
+### Scenario 3: Give Reward, Reward(Product, Company Share, Receive Reward)
+- **Give Reward**
+  - **Pre-Condition:**
+    - Investee or Investor must have selected the project to reward participants.
+  - **Scenario:**
+    - Investee provides the Investor with a reward in return for their investment.
+  - **Post-Condition:**
+    - Rewards are given to the project participants.
+
+- **Receive Reward**
+  - **Pre-Condition:**
+    - Investee or Investor must have determined the project from which they will receive the reward.
+  - **Scenario:**
+    - Product: Investor receives the return in the form of a product.
+    - Company Share: Investor receives the return in the form of company shares.
+  - **Post-Condition:**
+    - Users receive the reward.  
+
+### 9.2.3. Maintenance Use Case Diagram  
+<p align="center">
+<br>
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/d7f544c8-6464-4ae1-a08c-460234f0e497" alt="Use Case">
+  <br>
+  <em>Figure 6 Maintenance Use Case Diagram</em>
+</p>  
+
+# Brief Description:
+
+This use case involves transactions between Investee and Investor users. The first scenario covers listing projects and making investments. The second scenario includes the Investee seeking investment and the Investor making the investment by either purchasing company shares or donating to the project. The final scenario encompasses transactions such as acquiring products or company shares in return for the investments made.
+
+## Initial Step by Step Descriptions of Scenarios:
+
+### Scenario 1: Add Project List, View Project List, Invest a Project
+- **Add Project List**
+  - **Pre-Condition:**
+    - Investee must have logged into the system.
+  - **Scenario:**
+    - Investee adds new projects to the system.
+  - **Post-Condition:**
+    - A new project is successfully added to the system and listed.
+
+- **View Project List**
+  - **Pre-Condition:**
+    - Investor or Investee must have logged into the system.
+  - **Scenario:**
+    - Investor views the list of existing projects.
+  - **Post-Condition:**
+    - The list of existing projects is displayed to the user.
+
+- **Invest a Project**
+  - **Pre-Condition:**
+    - Investor must have viewed the projects and made a selection.
+  - **Scenario:**
+    - Investor chooses to invest in a specific project.
+  - **Post-Condition:**
+    - Investment is made into a specific project.
+
+### Scenario 2: Receive Investment, Buy Company Project Shares, Donation, Invest a Project
+- **Receive Investment**
+  - **Pre-Condition:**
+    - Investee must have added the projects to the system and they should have been selected by investors.
+  - **Scenario:**
+    - Investee receives investment for their projects.
+  - **Post-Condition:**
+    - Investment is made into the project.
+
+- **Buy Company Project Shares**
+  - **Pre-Condition:**
+    - Investor must have identified suitable projects to purchase shares of the company, enabling them to receive a proportional share of profits corresponding to the invested amount.
+  - **Scenario:**
+    - This scenario emphasizes that the "Buy Company Project Shares" step requires the investor to select appropriate projects for purchasing shares, allowing them to gain a proportionate share of profits based on their investment amount.
+  - **Post-Condition:**
+    - Shares of the company's projects are successfully acquired, entitling the investor to a proportional share of profits based on the invested amount.
+
+- **Invest a Project**
+  - **Pre-Condition:**
+    - Investor must have decided to invest in a new project.
+  - **Scenario:**
+    - Investor invests in a new project.
+    - Donation: Investor makes the investment through a donation.
+    - Invest a Project: Investor makes the investment by purchasing company shares.
+  - **Post-Condition:**
+    - Investment is made into the new project.
+
+### Scenario 3: Give Reward, Reward(Product, Company Share, Receive Reward)
+- **Give Reward**
+  - **Pre-Condition:**
+    - Investee or Investor must have selected the project to reward participants.
+  - **Scenario:**
+    - Investee provides the Investor with a reward in return for their investment.
+  - **Post-Condition:**
+    - Rewards are given to the project participants.
+
+- **Receive Reward**
+  - **Pre-Condition:**
+    - Investee or Investor must have determined the project from which they will receive the reward.
+  - **Scenario:**
+    - Product: Investor receives the return in the form of a product.
+    - Company Share: Investor receives the return in the form of company shares.
+  - **Post-Condition:**
+    - Users receive the reward.  
+
+## 9.5.	Safety Requirement
+The platform will adhere to stringent security measures, employing encryption standards, secure authentication protocols, and regular security audits to protect user data, financial transactions, and overall platform integrity.  
+
+# Software Design Document (SDD)
+
+
