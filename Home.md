@@ -26,7 +26,7 @@ The agricultural crowdfunding platform aims to revolutionize financial support f
 
   - [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Report)
 
-  - [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Presentation)
+  - [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/blob/main/docs/Project%20Presentation.pdf)
 
 
 ## Co-Advisors
