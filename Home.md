@@ -16,17 +16,17 @@ The agricultural crowdfunding platform aims to revolutionize financial support f
 
   - [CENG 407 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Work-Plan)
 
-  - [CENG 407 Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Literature-Review)
+  - [CENG 407 Literature Review ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Literature-Review)
 
-  - [CENG 407 Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Software-Requirement-Specification)
+  - [CENG 407 Software Requirement Specification ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Software-Requirement-Specification)
 
-  - [CENG 407 Project Webpage](https://agricrowd.vercel.app/)
+  - [CENG 407 Project Webpage ↗](https://agricrowd.vercel.app/)
 
-  - [CENG 407 Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Software-Design-Description)
+  - [CENG 407 Software Design Description ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Software-Design-Description)
 
-  - [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Report)
+  - [CENG 407 Project Report ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/Project-Report)
 
-  - [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/blob/main/docs/Project%20Presentation.pdf)
+  - [CENG 407 Project Presentation ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/blob/main/docs/Project%20Presentation.pdf)
 
 
 ## Co-Advisors
