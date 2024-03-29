@@ -73,8 +73,9 @@ During the testing process of the Agricrowd platform, each test case will be eva
 * 95% of the test cases passed.
 
 # 5. REFERENCES
-[1] Agricrowd_202305_Group5_SRS, December 16, 2023
-[2] Agricrowd_202305_Group5_SDD, January 5, 2024  
+[1] [Agricrowd_202305_Group5_SRS, December 16, 2023 ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-407-Software-Requirement-Specification)  
+
+[2] [Agricrowd_202305_Group5_SDD, January 5, 2024 ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-407-Software-Design-Description)  
 
 # 6. TEST DESIGN SPECIFICATIONS  
 
