@@ -32,8 +32,9 @@ The agricultural crowdfunding platform aims to revolutionize financial support f
 
 ### CENG 408 Documents  
 
-- [CENG 408 Test Plan Document ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-408-Test-Plan-Document)
+- [CENG 408 Test Plan Document ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-408-Test-Plan-Document)  
 
+- [CENG 408 User Manual ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-408-User-Manual) 
 
 ## Co-Advisors
 - Alper ATEŞ
