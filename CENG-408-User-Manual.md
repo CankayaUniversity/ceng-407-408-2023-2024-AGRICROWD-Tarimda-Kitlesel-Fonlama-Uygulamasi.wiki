@@ -72,7 +72,7 @@ Users can see the status of their uploaded projects on this screen. This compone
 #### 2.4.1.1. Operations for Approved Projects
 When the 'Operations' button is clicked and the selected 'dashboard' button is clicked on the opened card, it will provide access to the dashboard of the respective project. This dashboard will include features such as tracking investments/donations made, withdrawing the accumulated amount under appropriate conditions, and redistributing the obtained profit to the users who have invested.  
 
-![image26](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/e061ab9f-84ac-49c0-a7f3-aaad48b66f17)  
+<div align="center"><img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/ea6ec495-72a6-4a83-8d59-cf914d890595" /></div>  
 
 ### 2.4.2. Inactive Projects  
 
@@ -120,7 +120,7 @@ In this section, users can review the details of the selected project (category,
 
 ![image22](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/c833c1ed-9c51-4669-b288-8920fded6506)  
 
-# 5. Fundings
+# 5. Funding and Donation
 ## 5.1. Funding Projects
 Once you find a project you’d like to support, click on the “Fund” button. Then enter the amount you wish to contribute in ETH (Ethereum cryptocurrency).  
 
@@ -130,7 +130,7 @@ Finally confirm the transaction using your cryptocurrency wallet (such as metama
 
 ![image2](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/ef7b2e7a-2c3e-4eaf-8e1d-2245e5925da2)  
 
-![image17](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/92b9b8bc-e998-40d0-bdb1-c4b0c8fc3222)  
+<div align="center"><img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/92b9b8bc-e998-40d0-bdb1-c4b0c8fc3222" /></div>  
 
 ## 5.2. Donating to Projects  
 If you’d like to support a project without expecting any returns, you can donate to it. Enter  the amount you wish to donate in ETH (Ethereum Cryptocurrency).  
@@ -141,9 +141,7 @@ Finally confirm the transaction using your cryptocurrency wallet (such as metama
 
 ![image10](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/5448f7e5-3b92-4e55-96c4-13585a387529)  
 
-![image6](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/52658e1a-0fd2-4e28-a27e-0ff790547033)  
-
-
+<div align="center"><img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/assets/81823374/52658e1a-0fd2-4e28-a27e-0ff790547033" /></div> 
 
 
 
