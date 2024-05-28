@@ -1,0 +1,1 @@
+[You can download the project report document from here (202305_CENG407_Project_Report.pdf) ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/files/15467507/202305_CENG407_ProjectReport.pdf)
