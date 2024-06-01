@@ -4,7 +4,7 @@
 
 Welcome to the AGRICROWD Agricultural Crowdfunding Application wiki page!
 
-Advisor: Dr. Assoc. Prof. Gül TOKDEMİR
+Advisor: Assoc. Prof. Dr. Gül TOKDEMİR
 
 </div>
 <hr>
