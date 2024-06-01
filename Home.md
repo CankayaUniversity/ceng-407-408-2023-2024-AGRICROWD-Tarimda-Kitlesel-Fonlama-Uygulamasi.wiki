@@ -38,7 +38,7 @@ The agricultural crowdfunding platform aims to revolutionize financial support f
 
 - [CENG 408 Project Report ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-408-Project-Report)  
 
-- - [CENG 408 Project Poster ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-408-Project-Report)  
+- [CENG 408 Project Poster ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-408-Project-Poster)  
 
 - [CENG 408 Demo Video ↗](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AGRICROWD-Tarimda-Kitlesel-Fonlama-Uygulamasi/wiki/CENG-408-Demo-Video)   
 
